@@ -38,7 +38,7 @@ $$u = e^{\sigma\sqrt{\Delta t}}, \qquad d = \frac{1}{u}, \qquad R = e^{r\Delta t
 
 where $q$ is the risk-neutral probability of an up move. Option values are found by backward induction from the payoff at maturity:
 
-$$V_{j,i} = \frac{1}{R}\left[q\,V_{j,i+1} + (1-q)\,V_{j+1,i+1}\right]$$
+$$V_{j,i} = \frac{1}{R}\left[q V_{j,i+1} + (1-q) V_{j+1,i+1}\right]$$
 
 For an American option, each node takes the larger of this holding value and the exercise value.
 
